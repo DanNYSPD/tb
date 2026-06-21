@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolbox"
+version = "0.2.0"
+description = "System CLI to manage custom utility scripts and commands"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+toolbox = "toolbox.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["toolbox*"]
